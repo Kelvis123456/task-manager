@@ -13,3 +13,18 @@ id = "GHSA-gcqx-w48m-w2h4"
 ignoreUntil = 2027-01-08
 reason = "deepmerge, reached only through jest at dev time. No patched version exists yet. Revisit then."
 
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+ignoreUntil = 2027-02-14
+reason = "glob only runs in build, lint or test tooling with fixed patterns; fix needs a new major"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+ignoreUntil = 2027-02-14
+reason = "minimatch only runs in build, lint or test tooling with fixed patterns; fix needs a new major"
+
+[[IgnoredVulns]]
+id = "GHSA-qxr8-q827-836c"
+ignoreUntil = 2027-02-14
+reason = "glob only runs in build, lint or test tooling with fixed patterns; fix needs a new major"
